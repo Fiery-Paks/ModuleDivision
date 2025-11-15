@@ -1,0 +1,14 @@
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\bin\Debug\net8.0\ConsoleAppDivision.exe
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\bin\Debug\net8.0\ConsoleAppDivision.deps.json
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\bin\Debug\net8.0\ConsoleAppDivision.runtimeconfig.json
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\bin\Debug\net8.0\ConsoleAppDivision.dll
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\bin\Debug\net8.0\ConsoleAppDivision.pdb
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\ConsoleAppDivision.GeneratedMSBuildEditorConfig.editorconfig
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\ConsoleAppDivision.AssemblyInfoInputs.cache
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\ConsoleAppDivision.AssemblyInfo.cs
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\ConsoleAppDivision.csproj.CoreCompileInputs.cache
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\ConsoleAppDivision.dll
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\refint\ConsoleAppDivision.dll
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\ConsoleAppDivision.pdb
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\ConsoleAppDivision.genruntimeconfig.cache
+D:\MyDocuments\МТУСИ\3 курс\1 Сем\Основы безопасной разработки информационных систем\Задание\Project\ConsoleAppDivision\obj\Debug\net8.0\ref\ConsoleAppDivision.dll
