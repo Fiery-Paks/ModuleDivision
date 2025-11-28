@@ -30,7 +30,7 @@ string DivideWithDecimal(int dividend, int divisor)
         absDividend = absDividend - absDivisor;
         quotient++;
     }
-
+      
     result = quotient.ToString();
 
     if (absDividend > 0)
